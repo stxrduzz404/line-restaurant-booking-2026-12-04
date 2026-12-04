@@ -1,0 +1,15 @@
+# 自動化測試實際執行結果
+
+執行日期：2026-12-05
+執行目錄：E:\line_restaurant 12-04
+指令：.\.venv\Scripts\python.exe -m unittest -v
+
+- test_expired_hold_offers_next_and_overlap：ok
+- test_phone_normalization_and_admin_guard：ok
+- test_professor_sequence：ok（依序涵蓋 T01～T19、B1、B2）
+- test_restart_boundary_and_no_duplicate_notice：ok
+
+Ran 4 tests in 0.521s
+OK
+
+真實 LINE 實測與截圖另見「測試報告.md」及 evidence/；本檔只記錄自動化測試。
