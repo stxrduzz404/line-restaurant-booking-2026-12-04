@@ -60,10 +60,11 @@ LINE Webhook URL 使用 ngrok 的 HTTPS 網址加 `/callback`。後台：<http:/
 ## 繳交文件
 
 - [測試報告](測試報告.md)：T01～T19、B1、B2 的操作、預期、實際結果與截圖檔名。
-- [實際測試截圖](evidence/)：真實 LINE 對話、推播與後台畫面。
+- [實際測試截圖](https://github.com/stxrduzz404/line-restaurant-booking-2026-12-04/tree/main/evidence)：真實 LINE 對話、推播與後台畫面。
 - [資料結構分析](資料結構分析.md)：Queue、Min-Heap、Hash Table 與持久化流程。
 - [手動測試指南](手動測試指南.md)：逐題可複製指令。
 - [自動化測試結果](自動化測試結果.txt)：4 個測試方法的實際執行紀錄。
 - [AI 協作紀錄](AI協作紀錄.md)與[個人心得](個人心得.md)。
 
 GitHub 儲存庫：https://github.com/stxrduzz404/line-restaurant-booking-2026-12-04
+
