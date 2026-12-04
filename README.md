@@ -55,4 +55,15 @@ LINE Webhook URL 使用 ngrok 的 HTTPS 網址加 `/callback`。後台：<http:/
 .\.venv\Scripts\python.exe -m unittest -v
 ```
 
-測試使用獨立的 `test-run.db`，不改正式資料庫。測試通知模式 `TEST_NOTIFICATIONS=1` 避免 Push 額度消耗。`.env`、資料庫、備份與日誌被 `.gitignore` 排除。此資料夾原先沒有 Git remote；請在新建獨立 12/4 repository 後才設定 origin 與推送。
+測試使用獨立的 `test-run.db`，不改正式資料庫。測試通知模式 `TEST_NOTIFICATIONS=1` 避免 Push 額度消耗。`.env`、資料庫、備份與日誌被 `.gitignore` 排除。本作業已建立獨立的 12/4 GitHub 儲存庫，與原本 11/27 專案分開。
+
+## 繳交文件
+
+- [測試報告](測試報告.md)：T01～T19、B1、B2 的操作、預期、實際結果與截圖檔名。
+- [實際測試截圖](evidence/)：真實 LINE 對話、推播與後台畫面。
+- [資料結構分析](資料結構分析.md)：Queue、Min-Heap、Hash Table 與持久化流程。
+- [手動測試指南](手動測試指南.md)：逐題可複製指令。
+- [自動化測試結果](自動化測試結果.txt)：4 個測試方法的實際執行紀錄。
+- [AI 協作紀錄](AI協作紀錄.md)與[個人心得](個人心得.md)。
+
+GitHub 儲存庫：https://github.com/stxrduzz404/line-restaurant-booking-2026-12-04
